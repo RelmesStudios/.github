@@ -7,7 +7,7 @@
 [![GitHub Org](https://img.shields.io/badge/GitHub-Organization-181717?logo=github&logoColor=white)](https://github.com/RelmesStudios)
 [![Minecraft](https://img.shields.io/badge/Minecraft-Projects-62B47A?logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![Java](https://img.shields.io/badge/Java-Development-ED8B00?logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Friendly-2ea44f)]([https://github.com/](https://github.com/orgs/RelmesStudios/repositories))
+[![Open Source](https://img.shields.io/badge/Open%20Source-Friendly-2ea44f)]([https://github.com/orgs/RelmesStudios/repositories])
 
 </div>
 
